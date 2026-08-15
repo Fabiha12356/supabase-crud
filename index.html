@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./bootstrap.css">
+    <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+    <div class="container-fuild d-flex  flex-column justify-content-center align-item-center
+    text-center " id="form-div">
+<div class=" d-flex flex-column justify-content-center align-item-center w-25 my-5" id="parent">
+    <form class="w-100">
+    <label class="w-100 text-start py-2">  Name :
+        <input type="text" id="naam" class="w-100">
+    </label>
+    <br>
+    <label class="w-100 text-start py-2" >
+        Course :
+        <input type="text" id="cou_name" class="w-100" >
+    </label>
+    <br>
+    <label  class="w-100 text-start py-2">
+        Email :
+        <input type="text" id="email"class="w-100">
+    </label>
+</form>
+<div class="w-100 d-flex gap-2" id="btndiv">
+<button id="btn" class="w-50">Submit</button>
+</div>
+</div>
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="./bootstrap.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="./app.js"></script>
+    
+</body>
+</html>
